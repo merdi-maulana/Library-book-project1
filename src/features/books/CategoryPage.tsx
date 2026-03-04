@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { Book } from "@/types";
-import { Star, SlidersHorizontal, X } from "lucide-react";
+import { Star, X } from "lucide-react";
 import { useParams } from "react-router-dom";
 import BookCard from "@/components/BookCard";
 import { useCategories, useCategoryBooks } from "@/hooks/useBooks";
