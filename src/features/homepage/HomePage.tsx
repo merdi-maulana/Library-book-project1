@@ -7,7 +7,7 @@ export default function HomePage() {
 
   return (
     <div>
-      <div className="w-[361px] h-[160px] md:w-[1200px] md:h-[467px] mx-auto mb-4 rounded-2xl overflow-hidden">
+      <div className="w-[361px] h-[160px] md:w-full md:h-[467px] mx-auto mb-4 rounded-2xl overflow-hidden">
         <video
           src="/video/hero.mp4"
           autoPlay
